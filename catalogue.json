@@ -1,0 +1,45 @@
+{
+  "apps": [
+    {
+      "name": "neon-duel-3d",
+      "displayName": "NEON DUEL — 3D 1v1",
+      "subtitle": "Fast tactical one-versus-one arena",
+      "description": "A neon 3D arena shooter prototype with first-person movement, weapon switching, grenades, defensive walls and medkits. Invite a friend and fight in a two-player online duel.",
+      "controls": "WASD move, mouse aim, click fire, Space jump, Shift sprint, Q grenade, E build wall, H medkit, keys 1–4 switch weapons.",
+      "file": "index.html",
+      "version": "1.0.0",
+      "visibility": "UNLISTED",
+      "authMode": "REQUIRED",
+      "tags": [
+        "game-genre/shooter",
+        "game-feel/competitive"
+      ],
+      "types": [
+        "online",
+        "party"
+      ],
+      "party": {
+        "online": [
+          2
+        ]
+      },
+      "roomVoice": true,
+      "controller": {
+        "support": "off"
+      },
+      "surfaceTargets": {
+        "desktop": true,
+        "mobileLandscape": false,
+        "mobilePortrait": false
+      },
+      "primarySurface": "DESKTOP",
+      "sourceLocale": "en",
+      "server": {
+        "entry": "server/index.mjs",
+        "rooms": [
+          "duel"
+        ]
+      }
+    }
+  ]
+}
